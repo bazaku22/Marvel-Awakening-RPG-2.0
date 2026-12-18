@@ -1,0 +1,20 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "marvel:repulsor_gauntlet",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/items/repulsor_gauntlet"
+      },
+      "geometry": {
+        "default": "geometry.marvel.repulsor_gauntlet"
+      },
+      "render_controllers": [
+        "controller.render.marvel_item"
+      ]
+    }
+  }
+}
