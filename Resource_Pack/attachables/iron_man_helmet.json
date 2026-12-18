@@ -1,0 +1,20 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "marvel:iron_man_helmet",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/items/iron_man_helmet"
+      },
+      "geometry": {
+        "default": "geometry.marvel.iron_man_helmet"
+      },
+      "render_controllers": [
+        "controller.render.marvel_item"
+      ]
+    }
+  }
+}
