@@ -13,7 +13,13 @@ A Minecraft Bedrock RPG Add-On built around a player-created hero, equipment-bas
 - Separate Behavior Pack and Resource Pack manifests with unique UUIDs
 - Stable Script API dependency pinned to `@minecraft/server` 2.10.0 (the stable version documented for Bedrock 1.26.50)
 - Persistent character data using player dynamic properties
-- Level / XP progression and a basic HUD action bar
+- Level / XP progression, rank advancement, and a basic Stark-style HUD action bar
+- Inventory data model with 24 slots and an item catalog
+- Equipment slots and derived stat bonuses
+- Equipment-based hero power loadouts and unlock checks
+- Quest definitions, progress tracking, and reward payloads
+- Combat damage / energy-cost calculations
+- Skill point upgrades for attack, defense, health, and energy
 - Modular folder layout for future inventory, equipment, hero powers, combat, quests, and UI assets
 
 ## Install / test
@@ -26,11 +32,11 @@ A Minecraft Bedrock RPG Add-On built around a player-created hero, equipment-bas
 
 ## Roadmap
 1. Core foundation and persistent character data
-2. Stark-style UI and HUD
-3. Inventory, equipment, and item models
-4. Hero suits and power system
-5. Combat, skills, missions, and rewards
-6. Avengers base and integration testing
+2. Connect inventory, equipment, hero powers, quests, combat, and skill modules to gameplay interactions
+3. Build the Stark-style menu screens and mobile-friendly UI assets
+4. Create item geometry and texture assets for the Arc Reactor, Iron Man gear, Repulsor Gauntlet, and Captain America Shield
+5. Implement mission loops, rewards, and Avengers base interactions
+6. Package and test the Add-On in Minecraft Bedrock 1.26.52
 
 ## Compatibility note
 The Script API dependency is set to stable `2.10.0`, which Microsoft lists as stable for Bedrock 1.26.50. The target game version supplied for this project is 1.26.52; in-game validation is still required before claiming full compatibility.
