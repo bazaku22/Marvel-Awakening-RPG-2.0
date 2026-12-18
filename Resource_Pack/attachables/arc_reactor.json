@@ -1,0 +1,20 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "marvel:arc_reactor",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/items/arc_reactor"
+      },
+      "geometry": {
+        "default": "geometry.marvel.arc_reactor"
+      },
+      "render_controllers": [
+        "controller.render.marvel_item"
+      ]
+    }
+  }
+}
