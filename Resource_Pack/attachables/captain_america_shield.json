@@ -1,0 +1,20 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "marvel:captain_america_shield",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/items/captain_america_shield"
+      },
+      "geometry": {
+        "default": "geometry.marvel.captain_america_shield"
+      },
+      "render_controllers": [
+        "controller.render.marvel_item"
+      ]
+    }
+  }
+}
