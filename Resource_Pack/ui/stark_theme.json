@@ -1,0 +1,82 @@
+{
+  "theme": "stark_technology",
+  "version": 1,
+  "colors": {
+    "background": "#080D14",
+    "panel": "#101B28",
+    "panel_alt": "#142437",
+    "cyan": "#35D9F2",
+    "blue": "#287BCE",
+    "text": "#E8F5FF",
+    "muted": "#8298AA",
+    "danger": "#F0525F",
+    "energy": "#39C9F0",
+    "xp": "#F4C95D"
+  },
+  "layout": {
+    "safe_margin": 8,
+    "corner_radius": 5,
+    "border_width": 1,
+    "mobile_scale": 0.9
+  },
+  "typography": {
+    "heading": "Minecraft default bold",
+    "body": "Minecraft default",
+    "numeric": "Minecraft default"
+  },
+  "screens": [
+    {
+      "id": "character",
+      "title": "STARK // PROFILE",
+      "sections": [
+        "identity",
+        "rank",
+        "level",
+        "attributes",
+        "resources"
+      ]
+    },
+    {
+      "id": "inventory",
+      "title": "STARK // INVENTORY",
+      "sections": [
+        "24_slot_grid",
+        "item_details",
+        "sort_controls"
+      ]
+    },
+    {
+      "id": "equipment",
+      "title": "STARK // LOADOUT",
+      "sections": [
+        "helmet",
+        "chest",
+        "legs",
+        "boots",
+        "weapon",
+        "artifact",
+        "derived_stats"
+      ]
+    },
+    {
+      "id": "hero_power",
+      "title": "STARK // HERO SYSTEM",
+      "sections": [
+        "unlocked_powers",
+        "active_power",
+        "energy_cost",
+        "required_equipment"
+      ]
+    },
+    {
+      "id": "missions",
+      "title": "STARK // OPERATIONS",
+      "sections": [
+        "active_missions",
+        "objectives",
+        "rewards",
+        "completed"
+      ]
+    }
+  ]
+}
