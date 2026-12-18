@@ -20,6 +20,9 @@ A Minecraft Bedrock RPG Add-On built around a player-created hero, equipment-bas
 - Quest definitions, progress tracking, and reward payloads
 - Combat damage / energy-cost calculations
 - Skill point upgrades for attack, defense, health, and energy
+- Five initial geometry files and attachable bindings for Arc Reactor, Iron Man Helmet, Iron Man Armor, Repulsor Gauntlet, and Captain America Shield
+- Five custom item definitions and a shared item render controller
+- Stark interface design tokens and screen specifications
 - Modular folder layout for future inventory, equipment, hero powers, combat, quests, and UI assets
 
 ## Install / test
@@ -28,13 +31,13 @@ A Minecraft Bedrock RPG Add-On built around a player-created hero, equipment-bas
 3. Join the world and confirm the welcome message and HUD appear.
 4. Test progression with the in-game script console only after a dedicated test command is added.
 
-> This repository is the source project. It is not yet a tested `.mcaddon` release. Verify the pack in Minecraft 1.26.52 before publishing or distributing it.
+> This repository is the source project. It is not yet a tested `.mcaddon` release. The current equipment geometry is a first-pass blockout; PNG textures/icons and live Bedrock UI screens are not included yet. Verify the pack in Minecraft 1.26.52 before publishing or distributing it.
 
 ## Roadmap
 1. Core foundation and persistent character data
 2. Connect inventory, equipment, hero powers, quests, combat, and skill modules to gameplay interactions
-3. Build the Stark-style menu screens and mobile-friendly UI assets
-4. Create item geometry and texture assets for the Arc Reactor, Iron Man gear, Repulsor Gauntlet, and Captain America Shield
+3. Create high-detail geometry and PNG texture/icon assets for all five equipment items
+4. Implement the live Stark-style Bedrock UI screens and mobile interaction wiring
 5. Implement mission loops, rewards, and Avengers base interactions
 6. Package and test the Add-On in Minecraft Bedrock 1.26.52
 
