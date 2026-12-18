@@ -43,9 +43,7 @@ export class CharacterSystem {
     try {
       const saved = player.getDynamicProperty(PROPERTY_KEY);
       if (typeof saved === "string" && saved.length > 0) {
-        const character = normalizeCharacter(JSON.parse(saved));
-        this.save(player, character);
-        return character;
+        return normalizeCharacter(JSON.parse(saved));
       }
     } catch (error) {
       player.sendMessage("§c[STARK INTERFACE] Character data could not be read. A fresh profile was created.");
