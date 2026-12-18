@@ -1,0 +1,20 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "marvel:iron_man_chest",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/items/iron_man_chest"
+      },
+      "geometry": {
+        "default": "geometry.marvel.iron_man_armor"
+      },
+      "render_controllers": [
+        "controller.render.marvel_item"
+      ]
+    }
+  }
+}
