@@ -1,5 +1,21 @@
 {
   "resource_pack_name": "marvel_awakening_rpg_2",
   "texture_name": "atlas.items",
-  "texture_data": {}
+  "texture_data": {
+    "arc_reactor": {
+      "textures": "textures/items/arc_reactor"
+    },
+    "iron_man_helmet": {
+      "textures": "textures/items/iron_man_helmet"
+    },
+    "iron_man_chest": {
+      "textures": "textures/items/iron_man_chest"
+    },
+    "repulsor_gauntlet": {
+      "textures": "textures/items/repulsor_gauntlet"
+    },
+    "captain_america_shield": {
+      "textures": "textures/items/captain_america_shield"
+    }
+  }
 }
