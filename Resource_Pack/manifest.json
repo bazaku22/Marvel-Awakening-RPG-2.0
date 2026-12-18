@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Marvel Awakening RPG 2.0 - Resources",
+    "description": "Stark-inspired interface, textures, models, icons and visual assets.",
+    "uuid": "d0e2a714-9f65-42b8-ad43-5b0f8e1a6c94",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "e1f3b825-a076-43c9-be54-6c1f9a2b7d05",
+      "version": [1, 0, 0]
+    }
+  ]
+}
